@@ -287,7 +287,7 @@ em.amp { font-family: "Cormorant"; font-style: italic; font-weight: 400; color: 
 .hora-texto { font-size: .86rem; letter-spacing: .2em; color: var(--texto); }
 
 /* ---------- 8 · traje ---------- */
-.subtitulo { font-size: .9rem; color: var(--oliva); margin-top: -.8rem; padding-left: .28em; }
+.subtitulo { font-size: .9rem; color: var(--oliva); margin-top: -.8rem; padding-left: .28em; text-wrap: balance; }
 .traje-colunas { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; max-width: var(--largura); color: var(--texto); }
 .traje-colunas strong { font-family: "Jost"; font-weight: 500; font-size: .82rem; letter-spacing: .2em; text-transform: uppercase; color: var(--marinho); }
 
